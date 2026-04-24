@@ -1,0 +1,14 @@
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\bin\Debug\net8.0\ATM Banking System.exe
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\bin\Debug\net8.0\ATM Banking System.deps.json
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\bin\Debug\net8.0\ATM Banking System.runtimeconfig.json
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\bin\Debug\net8.0\ATM Banking System.dll
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\bin\Debug\net8.0\ATM Banking System.pdb
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\obj\Debug\net8.0\ATM Banking System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\obj\Debug\net8.0\ATM Banking System.AssemblyInfoInputs.cache
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\obj\Debug\net8.0\ATM Banking System.AssemblyInfo.cs
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\obj\Debug\net8.0\ATM Banking System.csproj.CoreCompileInputs.cache
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\obj\Debug\net8.0\ATM Banking System.dll
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\obj\Debug\net8.0\refint\ATM Banking System.dll
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\obj\Debug\net8.0\ATM Banking System.pdb
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\obj\Debug\net8.0\ATM Banking System.genruntimeconfig.cache
+D:\Cairo Code School (Assessment)\s3\ATM Banking System\ATM Banking System\obj\Debug\net8.0\ref\ATM Banking System.dll
